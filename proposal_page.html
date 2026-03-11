@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>One Important Question</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .card {
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    text-align: center;
+    max-width: 500px;
+  }
+
+  h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+
+  p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 30px;
+  }
+
+  button {
+    font-size: 18px;
+    padding: 12px 28px;
+    margin: 10px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+  }
+
+  .yes {
+    background: #ff4d6d;
+    color: white;
+  }
+
+  .yes2 {
+    background: #ff85a1;
+    color: white;
+  }
+
+  #result {
+    margin-top: 30px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff4d6d;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h1>❤️ One Important Question ❤️</h1>
+  <p>You make my life happier than I ever imagined.<br>
+  There is just one thing I want to ask you...</p>
+
+  <h2>Will you marry me?</h2>
+
+  <button class="yes" onclick="answer()">Yes ❤️</button>
+  <button class="yes2" onclick="answer()">Yes, of course ❤️</button>
+
+  <div id="result"></div>
+</div>
+
+<script>
+function answer() {
+  document.getElementById('result').innerHTML = "She said YES! 💍";
+}
+</script>
+
+</body>
+</html>
